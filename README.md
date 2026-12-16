@@ -1,52 +1,25 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" alt="Pranesh Bandiya — full-stack applications and machine learning at IIT Bombay" width="100%" />
-</p>
+[![Pranesh Bandiya · Software engineering and applied AI · IIT Bombay](assets/pranesh.svg)](https://pranesh-bandiya-portfolio-blush.vercel.app/)
 
-### Hi, I'm Pranesh
+[**Portfolio**](https://pranesh-bandiya-portfolio-blush.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/pranesh-bandiya-985398370/) &nbsp; · &nbsp; [Email](mailto:praneshbandiya@gmail.com) &nbsp; · &nbsp; [Résumé](https://pranesh-bandiya-portfolio-blush.vercel.app/resume)
 
-I'm **Pranesh Bandiya**, a student at **IIT Bombay**. I build full-stack applications and machine-learning projects, with an interest in the complete path from data and models to usable software.
+I study Mechanical Engineering at **IIT Bombay** and work as a **Forward Deployed Engineer at AlphaCode AI**.
 
-My repositories include local study tools, computer-vision experiments, reinforcement-learning environments, and constrained pricing analysis. I keep setup instructions, evaluation evidence, and limitations alongside the code.
+Lately I’ve been working on a question that came up while building Meet Bot. Can we get a useful answer in front of a salesperson before the conversation moves on? On the same five recorded questions, I got the median wait down from **8.45 seconds to 1.51** by changing when we save data and open connections. [See the timings](https://github.com/CodeAcc2007-dev/meet-bot/blob/main/docs/06-latency.md).
 
-### Selected projects
+## Selected work
 
-| Project | What it does | Stack |
-|---|---|---|
-| [LearnPath Study Planner](https://github.com/CodeAcc2007-dev/learnpath-study-planner) | A local course workspace for playlists, lessons, practice, and study progress | React · TypeScript · FastAPI · SQLite |
-| [Facial Expression Recognition](https://github.com/CodeAcc2007-dev/facial-expression-recognition) | Duplicate-safe ResNet-18 experiments and probability ensembling; **67.86% saved validation accuracy** | PyTorch · torchvision · pandas |
-| [Retail Price Optimization](https://github.com/CodeAcc2007-dev/retail-price-optimization) | Interpretable demand modelling and constrained pricing for a **49-SKU simulated retail case** | Python · pandas · SciPy |
-| [Traffic Sign Classifier](https://github.com/CodeAcc2007-dev/WiDS-Traffic-Sign-Classifier) | A 43-class CNN for GTSRB; **97.70% recorded notebook test accuracy** | TensorFlow · Keras · scikit-learn |
-| [RL Arena](https://github.com/CodeAcc2007-dev/RL-Arena-SoC) | Pygame grid games, a custom Gymnasium maze, and PPO training | Pygame · NumPy · Stable-Baselines3 |
-| [Tutorial Quality Scorer](https://github.com/CodeAcc2007-dev/tutorial-quality-scorer) | A regression exercise on **synthetic** tutorial metadata, with baseline comparisons | scikit-learn · pandas · Matplotlib |
+| Project | What I built | Use |
+| :--- | :--- | :--- |
+| **[Meet Bot](https://github.com/CodeAcc2007-dev/meet-bot)** | A Google Meet extension that suggests replies using the agency’s past work and lets a rep approve a prototype brief. | AlphaCode AI · review only |
+| **[KRNL](https://github.com/CodeAcc2007-dev/KRNLv3)** | An inbox for campus email. Ask what’s due this week and open the original messages behind the answer. | [MIT](https://github.com/CodeAcc2007-dev/KRNLv3/blob/main/LICENSE) |
+| **[Tenderline](https://github.com/CodeAcc2007-dev/tenderline-track3)** | A procurement tool that checks supplier quotes against requirements and compares the cost of splitting an order. | Review only |
+| **[LearnPath](https://github.com/CodeAcc2007-dev/learnpath-study-planner)** | A study planner that turns playlists into lessons and keeps track of where I left off. | Personal study |
+| **[LearnPath DSA](https://github.com/CodeAcc2007-dev/learnpath-dsa)** | A C++ study path pairing 113 videos with readings and practice problems. | [MIT code · separate content terms](https://github.com/CodeAcc2007-dev/learnpath-dsa#attribution) |
 
-The repositories explain which results are recorded experiments, validation measurements, or simulated scenarios. Expression-category predictions do not establish a person's emotional state; synthetic tutorial scores do not measure real teaching quality.
+## Experiments
 
-### 🔭 What I'm building right now
+- **[EpochZero](https://github.com/CodeAcc2007-dev/epochzero-hyde-hackathon)** · My two agents explore how far to plan ahead in a turn and when to respond to an opponent’s next move. [Matched games](https://github.com/CodeAcc2007-dev/epochzero-hyde-hackathon/blob/main/team-work/member-3/implementation/round-2/BUILD-AND-RESULTS.md)
+- **[UrbanCart](https://github.com/CodeAcc2007-dev/retail-price-optimization)** · I modelled demand for 49 products and tested price changes while keeping sales volume above a set floor. The retail data is simulated.
+- **[Computer vision](https://github.com/CodeAcc2007-dev/facial-expression-recognition)** · I compared ResNet models after checking the training and validation sets for duplicate images. I also trained a [43-class traffic sign classifier](https://github.com/CodeAcc2007-dev/WiDS-Traffic-Sign-Classifier).
 
-<table>
-  <tr>
-    <td width="90" align="center" valign="top"><h2>🚀</h2></td>
-    <td valign="top">
-      <b><a href="https://github.com/CodeAcc2007-dev/KRNLv3">KRNL</a></b> — a live campus email &amp; deadline intelligence PWA for IIT Bombay students.<br/>
-      It sorts your inbox, extracts deadlines automatically, and lets you ask your mail questions in plain English.<br/>
-      <br/>
-      <code>FastAPI</code> &nbsp;<code>React</code>&nbsp; <code>Qdrant</code> &nbsp;<code>Celery</code>&nbsp; <code>Supabase</code>
-      &nbsp;&nbsp;•&nbsp;&nbsp; <a href="https://krnlv3.vercel.app"><b>Live&nbsp;app&nbsp;→</b></a>
-    </td>
-  </tr>
-</table>
-
-### Tools I work with
-
-**Languages:** Python, TypeScript, JavaScript, C++  
-**Applications:** React, Vite, FastAPI, SQL, SQLite  
-**Machine learning:** PyTorch, TensorFlow/Keras, NumPy, pandas, scikit-learn  
-**Workflow:** Git, Linux, reproducible experiments, documented setup
-
-### Connect
-
-[LinkedIn](https://www.linkedin.com/in/pranesh-bandiya-985398370/) · [Email](mailto:praneshbandiya@gmail.com)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/CodeAcc2007-dev/CodeAcc2007-dev/output/github-snake-dark.svg" alt="Animated GitHub contribution history" width="100%" />
-</p>
+[**Repository permissions**](https://github.com/CodeAcc2007-dev/CodeAcc2007-dev/blob/main/USAGE.md) · AlphaCode AI work is shared for collaboration and review only. Please check each repository’s terms before reusing anything.
